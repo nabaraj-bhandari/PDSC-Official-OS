@@ -1,7 +1,7 @@
 export const EventsData = [
   {
     title: "Design Thinking",
-    date: "June 24th - 25th, 2025",
+    date: "June 24th-25th, 2025",
     description:
       "Successfully wrapped up 2 days interactive Design Thinking workshop, engaging participants in hands-on activities to foster creative problem-solving and innovation.",
     completed: true,

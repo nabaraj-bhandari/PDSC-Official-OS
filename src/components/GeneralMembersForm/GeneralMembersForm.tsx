@@ -101,7 +101,7 @@ export default function GeneralMembersForm() {
               >
                 Wanna be a part of it?
                 <em style={{ color: "#44aa70" }}>
-                  &nbsp; Application for the year 2026-2027 is open!
+                  &nbsp; Application for the year 2036-2037 is open!
                 </em>
               </h4>
             </div>
