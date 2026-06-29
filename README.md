@@ -1,75 +1,60 @@
-# React + TypeScript + Vite
+# PDSC – Plan · Design · Solve · Create
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**PDSC** is an autonomous student organization based at the **Pulchowk Campus, Institute of Engineering (IOE), Nepal**. We exist to bridge the gap between academia and the real world by creating opportunities for students to gain hands-on experience, explore interdisciplinary collaboration, and build future-ready skills.
 
-Currently, two official plugins are available:
+Through curated workshops, hackathons, design challenges, and knowledge-sharing sessions, we bring learning to life — beyond classrooms and into the world of solving actual problems.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 🚀 What We Do
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+We believe in learning by doing. At PDSC, we:
 
-## Expanding the ESLint configuration
+- Host **industry-relevant workshops** and **skill-building sessions**
+- Organize **hackathons**, **design sprints**, and collaborative events
+- Build a platform for students to **ideate, prototype, and execute**
+- Foster a community of **creators, innovators, and leaders**
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Whether you're a coder, designer, strategist, or just curious — there's space here to grow, lead, and make an impact.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+---
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🎯 Our Mission
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+To cultivate a forward-thinking student community that is empowered to:
+- **Plan** strategically
+- **Design** with purpose
+- **Solve** with clarity
+- **Create** with impact
 
-```
+Our goal is simple: **transform students into industry-ready problem solvers** through exposure, practice, and collaboration.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 💡 Our Core Values
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- **Respectful Collaboration**  
+  Diverse ideas thrive in an open, respectful space. We encourage dialogue and believe every voice matters.
 
-```
+- **Inclusivity & Diversity**  
+  We celebrate different backgrounds, disciplines, and perspectives — because that’s where innovation begins.
+
+- **Empathy & Accountability**  
+  We’re a team of passionate learners. Mistakes are part of the process — ownership and growth are what matter.
+
+- **Integrity-Driven Learning**  
+  Our focus is on meaningful growth, not just output. We prioritize effort, curiosity, and community over competition.
+
+---
+
+## 📬 Get Involved
+
+PDSC is open to all curious minds who want to build, collaborate, and lead. If you're looking to connect your academic learning to the real world — this is your place.
+
+📧 Email: [pdsc.nepal@gmail.com](mailto:pdsc.nepal@gmail.com)  
+🌐 Website: [pdscnepal.org.np](https://pdscnepal.org.np)
+
+---
+
+> _"We’re not just a club — we’re a launchpad for the builders, thinkers, and leaders of tomorrow."_
+
